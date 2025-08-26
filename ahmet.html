@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            height: 100%;
+            align-items: center;
+            background-color: hsl(270, 20%, 96%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .div-1 {
+            width: 18.75rem;
+            height: 42.5rem;
+            border: 1px solid black;
+            border-radius: 0.5rem;
+            padding: 0.625rem;
+            margin-top: 9.125rem;
+            margin-left: 35rem;
+            box-shadow: 0.625rem 0.625rem 0.625rem;
+            z-index: 1;
+             transform: scaleY(0.85);
+        }
+
+        section {
+            width: 100%;
+            height: 100%;
+            border-radius: 0.5rem;
+            background-color: rgb(252, 245, 245);
+        }
+
+        main {
+            width: 100%;
+            height: 5rem;
+            background: #b000b0;
+            background: linear-gradient(90deg, rgba(176, 0, 176, 1) 0%, rgba(247, 92, 198, 1) 81%, rgba(224, 69, 255, 1) 100%);
+            border-radius: 0.625rem 0.625rem 0 0;
+        }
+
+        article {
+            width: 75%;
+            height: 1.25rem;
+            margin: auto;
+            background-color: white;
+            border-radius: 0px 0px 10px 10px;
+        }
+
+        .div-2 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 0.5rem;
+        }
+
+        .div-3 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .div-4 {
+            border: 1px solid black;
+            margin: 0rem 0.3125rem;
+            width: 1.875rem;
+            height: 1.875rem;
+            border-radius: 50%;
+            overflow: hidden;
+            padding: 1px;
+            background-color: white;
+            border: none;
+        }
+
+        .div-5 {
+            margin-right: 0.625rem;
+        }
+
+        .div-4 img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+        }
+
+        .div-6 {
+            border: 1px solid black;
+            width: 80%;
+            padding: 0.625rem;
+            margin-top: 0.625rem;
+            border-radius: 1.25rem;
+            background-color: rgb(240, 207, 207);
+            border: none;
+        }
+
+        .div-7 {
+            display: grid;
+            grid-template-columns: repeat(3, 4.375rem);
+            margin-left: 5rem;
+            margin-top: 1.875rem;
+
+        }
+
+        .resim {
+            width: 3.125rem;
+            height: 3.125rem;
+        }
+
+        .resim img {
+            width: 100%;
+            height: 100%;
+            border-radius: 0.625rem;
+        }
+
+        .div-8 {
+            border: 1px solid black;
+            width: 80%;
+            padding: 0.625rem;
+            margin-top: 0.625rem;
+            border-radius: 1.25rem;
+            background-color: white;
+            border: none;
+            margin-left: 3.125rem;
+        }
+
+        .div-9 {
+            border: 1px solid black;
+            width: 50%;
+            padding: 0.625rem;
+            margin-top: 0.625rem;
+            border-radius: 1.25rem;
+            background-color: white;
+            border: none;
+            margin-left: 8.125rem;
+        }
+
+        .div-10 {
+            border: 1px solid black;
+            width: 80%;
+            padding: 0.625rem;
+            margin-top: 0.625rem;
+            border-radius: 1.25rem;
+            background-color: rgb(240, 207, 207);
+            border: none;
+        }
+
+        .div-11 {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 0.625rem;
+            border: 1px solid black;
+            width: 80%;
+            padding: 0.625rem;
+            background-color: #b000b0;
+            border-radius: 0.625rem 0.625rem 0.625rem 0.125rem;
+            color: white;
+        }
+
+        .div-12 {
+            display: flex;
+        }
+
+        .yuvarlak {
+            border: 1px solid white;
+            width: 1.25rem;
+            height: 1.25rem;
+            border-radius: 50%;
+            margin-right: 0.315rem;
+        }
+
+        .div-13 {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 0.625rem;
+            border: 1px solid black;
+            width: 100%;
+            padding: 0.625rem;
+            background-color: white;
+            border-radius: 0.625rem;
+            color: white;
+            border: none;
+        }
+
+        .yuvarlak1 {
+            border: 1px solid black;
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 50%;
+            background-color: black;
+            padding: 0.625rem;
+        }
+
+        .boya {
+            position: absolute;
+            top: 0;
+            left: 0;
+            border: 1px solid black;
+            width: 35%;
+            height: 95vh;
+            background-color: #b000b0;
+            border-radius: 0 0 100% 100%;
+
+        }
+
+        .boya2 {
+            position: absolute;
+            top: 16.3%;
+            left: 77%;
+            border: 1px solid black;
+            width: 20%;
+            height: 70vh;
+            background-color: antiquewhite;
+            margin-top: 1.73125rem;
+            border-radius: 100% 0 0 0;
+            transform: scale(1.3);
+            border: none;
+
+        }
+
+        .paraf{
+            z-index: 20;
+            margin-top: 14rem;
+            margin-right: 24.5rem;
+        }
+
+        @media screen and (max-width: 375px) {
+            body {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .boya {
+                height: 80vh;
+                width: 40%;
+            }
+
+            .paraf {
+                margin: 3.125rem;
+            }
+
+            .boya2 {
+                display: none !important;
+            }
+
+            .div-1 {
+                transform: scale(0.7);
+                width: 80%;
+                height: auto;
+                margin:  auto;
+                
+
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="boya"></div>
+    <div class="div-1">
+        <section>
+            <main>
+                <article>
+
+                </article>
+                <div class="div-2">
+                    <div class="div-3">
+                        <div><i class="fa-solid fa-less-than" style="color: white; margin-left: 5px;"></i></div>
+                        <div class="div-4"><img src="avatar.jpg" alt=""></div>
+                        <div>
+                            <h2 style="font-size: 16px; color: white; font-family:Rubik">Samuel Green</h2>
+                            <p style="font-size: 8px; color: white; font-family:Rubik">Available to walk</p>
+                        </div>
+                    </div>
+                    <div class="div-5"><i class="fa-solid fa-ellipsis-vertical" style="color: white;"></i></div>
+                </div>
+            </main>
+            <div class="div-6">
+                <p>That sounds great. I’d be happy with that.</p>
+            </div>
+            <div class="div-6">
+                <p>Could you send over some pictures of your dog, please?</p>
+            </div>
+            <div class="div-7">
+                <div class="resim"><img src="./chat-app-css-illustration-master/images/dog-image-1.jpg" alt="">
+                </div>
+                <div class="resim"><img src="./chat-app-css-illustration-master/images/dog-image-2.jpg" alt="">
+                </div>
+                <div class="resim"><img src="./chat-app-css-illustration-master/images/dog-image-3.jpg" alt="">
+                </div>
+            </div>
+            <div class="div-8">
+                <p> Here are a few pictures. She’s a happy girl!</p>
+            </div>
+            <div class="div-9">
+                <p>Can you make it?</p>
+            </div>
+            <div class="div-10">
+                <p>She looks so happy! The time we discussed works. How long shall I take her out for?</p>
+            </div>
+            <div class="div-11">
+                <div class="div-12">
+                    <div class="yuvarlak"></div>
+                    <div>30 minute walk</div>
+                </div>
+                <div style="font-weight: 20px;  padding-right: 5px;">
+                    <i class="fa-solid fa-dollar-sign" style="margin-right: 5px;">29</i>
+                </div>
+            </div>
+            <div class="div-11">
+                <div class="div-12">
+                    <div class="yuvarlak"></div>
+                    <div>1 hour walk</div>
+                </div>
+                <div style="font-weight: 20px; padding-right: 5px;">
+                    <i class="fa-solid fa-dollar-sign" style="margin-right: 5px;">49</i>
+                </div>
+            </div>
+            <div class="div-13">
+                <div style="color: rgb(228, 193, 147); margin: 10px;">Type a message…</div>
+                <div class="yuvarlak1"><i class="fa-solid fa-greater-than" style="color: white;"></i></div>
+            </div>
+        </section>
+    </div>
+    <div class="paraf">
+        <h2 style="text-align:start; margin-bottom: 20px; font-size: 40px;"> Simple booking</h2>
+        <p style="text-align: start; line-height: 1.8;">Stay in touch with our dog walkers through the chat <br>
+            interface. This makes it easy to
+            discuss arrangements and <br> make bookings. Once the walk has been completed you can <br>rate
+            your walker and book again all through the chat.</p>
+    </div>
+    <div class="boya2"></div>
+
+</body>
+
+</html>
